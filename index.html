@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Adjust two polarizers to see how their relative angle controls transmitted light.">
+  <title>Polarizer Light Lab</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.mjs"></script>
+</head>
+<body>
+<main>
+  <div class="heading">
+    <div><h1>Polarizer Light Lab</h1><p>Adjust two polarizers to see how their relative angle controls transmitted light.</p></div>
+    <a href="https://github.com/netcodermike/polarizer-light-lab">Project source ↗</a>
+  </div>
+  <div class="workspace">
+    <section class="panel stage" aria-label="Project workspace">
+      <canvas width="760" height="410" aria-label="Light transmission diagram and curve"></canvas>
+      <p id="reading" role="status"></p>
+    </section>
+    <section class="panel controls" aria-label="Controls">
+      <form id="settings"><label for="angle">Relative angle (degrees)<output id="angle-value" for="angle"></output><input id="angle" type="range" min="0" max="180" step="1" value="35"></label><label for="incoming">Input intensity (%)<output id="incoming-value" for="incoming"></output><input id="incoming" type="range" min="10" max="100" step="1" value="100"></label><p>The input is already polarized. Rotate the second filter to see how quickly it blocks the light.</p></form>
+    </section>
+  </div>
+</main>
+</body>
+</html>
