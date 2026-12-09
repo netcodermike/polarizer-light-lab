@@ -14,6 +14,8 @@ Run the following command in this repository and open [localhost:8000](http://lo
 
 The simulation uses Malus’s law, I = I₀ cos²(θ). The first arrow represents already-polarized incident light. The model assumes an ideal second polarizer and omits wavelength, reflections and material losses.
 
+Set a target fraction of the incoming intensity to find both matching orientations between 0° and 180°. The dashed line and purple markers show the intersections on the curve.
+
 ## Verify
 
 Run the following command with Node.js 22 or newer.

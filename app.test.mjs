@@ -1,6 +1,11 @@
 import assert from 'node:assert/strict';
-import { transmitted } from './app.mjs';
+import { targetAngles, transmitted } from './app.mjs';
 assert.equal(transmitted(100, 0), 100);
 assert.ok(transmitted(100, 90) < 1e-10);
 assert.equal(transmitted(60, 180), 60);
 assert.ok(Math.abs(transmitted(50, 45) - 25) < 1e-10);
+assert.equal(transmitted(100,90),0);
+assert.ok(Number.isFinite(transmitted(100,Number.MAX_VALUE)));
+assert.throws(()=>transmitted(-1,90),RangeError);
+assert.deepEqual(targetAngles(0),[90,90]);
+for (const angle of targetAngles(25)) assert.ok(Math.abs(transmitted(100,angle)-25)<1e-10);
